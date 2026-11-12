@@ -1,0 +1,49 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw satellite data
+data_raw/
+
+# Processing outputs
+output/
+qc_output/
+
+# Temporary files
+*.tmp
+*.bak
+
+# VS Code
+.vscode/
+
+# Large generated CSV files
+/specular_all_files.csv
+/output/
+program/output/
+
+# Raw satellite data
+data_raw/
+
+# Quality control and processing outputs
+qc_output/
+
+# Satellite data formats
+*.HDF
+*.HDF5
+*.hdf
+*.hdf5
+*.h5
+*.nc
+
+# Temporary files
+*.tmp
+*.bak

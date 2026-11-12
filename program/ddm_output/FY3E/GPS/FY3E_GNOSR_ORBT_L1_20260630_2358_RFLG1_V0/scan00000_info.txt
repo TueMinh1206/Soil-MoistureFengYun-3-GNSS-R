@@ -1,0 +1,21 @@
+FY-3 GNOS-R DDM
+====================
+File: FY3E_GNOSR_ORBT_L1_20260630_2358_RFLG1_V0.HDF
+Satellite: FY3E
+GNSS: GPS
+Product code: RFLG
+Channel: 1
+Date: 20260630
+Time: 2358
+Version: V0
+Scan index: 0
+DDM shape: (122, 20)
+Number of scans: 922
+Noise raw: 6293844.620154053
+Power factor: 236.92627800492426
+Specular row: 61.72360742887004
+Specular column: 10.0
+Peak row: 62.4
+Peak column: 10.0
+Specular latitude: -4.901998487023104
+Specular longitude: 264.17060266610764

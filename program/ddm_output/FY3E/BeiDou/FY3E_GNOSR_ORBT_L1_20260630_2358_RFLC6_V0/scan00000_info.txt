@@ -1,0 +1,21 @@
+FY-3 GNOS-R DDM
+====================
+File: FY3E_GNOSR_ORBT_L1_20260630_2358_RFLC6_V0.HDF
+Satellite: FY3E
+GNSS: BeiDou
+Product code: RFLC
+Channel: 6
+Date: 20260630
+Time: 2358
+Version: V0
+Scan index: 0
+DDM shape: (122, 20)
+Number of scans: 554
+Noise raw: 3721409.265121817
+Power factor: 236.10131449344925
+Specular row: 61.77921096093133
+Specular column: 10.0
+Peak row: 68.0
+Peak column: 10.0
+Specular latitude: -11.21239026799314
+Specular longitude: 260.821286134903

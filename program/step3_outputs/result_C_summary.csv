@@ -1,0 +1,10 @@
+﻿nhánh,cấu_hình,n,n_ok,mv_median,mv_p25,mv_p75,flag1,flag3,flag5
+"(a) coherent, P","S0: không hiệu chỉnh (τ=0, h=0)",184,23,0.02855098881287934,0.010570486578563786,0.06330666018761183,5,0,156
+"(a) coherent, P","S1: nhẹ (τ=0.2, h=0.1)",184,30,0.0598058531887765,0.03765976209691272,0.0971076283902991,5,0,149
+"(a) coherent, P","S2: trung bình (τ=0.4, h=0.2)",184,39,0.10116320558350304,0.031598228176822146,0.17972224266353937,5,2,138
+"(b) incoherent, NBRCS","nsmc | S0: không hiệu chỉnh (τ=0, h=0)",184,0,,,,12,172,0
+"(b) incoherent, NBRCS","nsmc | S1: nhẹ (τ=0.2, h=0.1)",184,0,,,,12,172,0
+"(b) incoherent, NBRCS","nsmc | S2: trung bình (τ=0.4, h=0.2)",184,0,,,,12,172,0
+"(b) incoherent, NBRCS","self | S0: không hiệu chỉnh (τ=0, h=0)",184,0,,,,4,180,0
+"(b) incoherent, NBRCS","self | S1: nhẹ (τ=0.2, h=0.1)",184,0,,,,4,180,0
+"(b) incoherent, NBRCS","self | S2: trung bình (τ=0.4, h=0.2)",184,0,,,,4,180,0
