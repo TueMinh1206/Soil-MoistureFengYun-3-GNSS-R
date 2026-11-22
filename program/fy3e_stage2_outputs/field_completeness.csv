@@ -1,0 +1,14 @@
+﻿field,dtype,non_null,missing_pct
+source_file,str,8461,0.0
+record_index,int64,8461,0.0
+sp_lon,float64,8461,0.0
+sp_lat,float64,8461,0.0
+incidence_angle,float64,8461,0.0
+quality_flag,int64,8461,0.0
+nbrcs,float64,8461,0.0
+surface_type,float64,8461,0.0
+time_raw,float64,8461,0.0
+time_epoch,str,8461,0.0
+time_utc,str,8461,0.0
+time_correction_s,float64,8461,0.0
+time_status,str,8461,0.0

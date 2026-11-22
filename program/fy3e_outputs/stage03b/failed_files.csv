@@ -1,0 +1,9 @@
+﻿source_file,n_total,n_valid_coordinates,n_bbox,time_status,error
+FY3E_GNOSR_ORBT_L1_20230126_2142_RFLC6_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 39633776, sblock->base_addr = 0, stored_eof = 39637124)"
+FY3E_GNOSR_ORBT_L1_20230128_0641_RFLG2_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 36832432, sblock->base_addr = 0, stored_eof = 36832764)"
+FY3E_GNOSR_ORBT_L1_20220716_2349_RFLG4_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 2903264, sblock->base_addr = 0, stored_eof = 7452468)"
+FY3E_GNOSR_ORBT_L1_20220717_2330_RFLG1_V0.HDF,,,,failed,Unable to synchronously open file (file signature not found)
+FY3E_GNOSR_ORBT_L1_20220718_2311_RFLG3_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 16876496, sblock->base_addr = 0, stored_eof = 21667648)"
+FY3E_GNOSR_ORBT_L1_20220719_2342_RFLG3_V0.HDF,,,,failed,Unable to synchronously open file (file signature not found)
+FY3E_GNOSR_ORBT_L1_20220720_2323_RFLC6_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 17978688, sblock->base_addr = 0, stored_eof = 31159328)"
+FY3E_GNOSR_ORBT_L1_20220721_2032_RFLG1_V0.HDF,,,,failed,"Unable to synchronously open file (truncated file: eof = 828464, sblock->base_addr = 0, stored_eof = 24277860)"

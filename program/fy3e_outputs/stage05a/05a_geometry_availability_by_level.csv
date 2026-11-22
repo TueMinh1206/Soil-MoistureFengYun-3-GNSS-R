@@ -1,0 +1,16 @@
+﻿variable,level,n_total,n_finite,pct_finite
+inc_angle_deg,1,19262,19262,100.0
+inc_angle_deg,2,1920,1920,100.0
+inc_angle_deg,3,2572,2572,100.0
+tx_sp_range_m,1,19262,19261,99.99480843110788
+tx_sp_range_m,2,1920,1920,100.0
+tx_sp_range_m,3,2572,2572,100.0
+rx_sp_range_m,1,19262,19262,100.0
+rx_sp_range_m,2,1920,1920,100.0
+rx_sp_range_m,3,2572,2572,100.0
+fresnel_coeff_square,1,19262,19262,100.0
+fresnel_coeff_square,2,1920,1920,100.0
+fresnel_coeff_square,3,2572,2572,100.0
+quality_flag,1,19262,19262,100.0
+quality_flag,2,1920,1920,100.0
+quality_flag,3,2572,2572,100.0

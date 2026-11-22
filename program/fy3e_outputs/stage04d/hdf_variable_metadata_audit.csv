@@ -1,0 +1,33 @@
+﻿dataset,present,shape,dtype,units,Description,Slope,Intercept,FillValue,valid_range
+DDM/Ddm_raw_data,True,"(122, 20, 1104)",float64,none,122x20 array of DDM bin raw counts. These are the uncalibrated power values produced by the receiver.,1.0,0.0,-99999999.9,"0.0, 4000000000.0"
+DDM/Ddm_noise_raw,True,"(1104,)",float64,none,The mean noise floor of the raw DDM,1.0,0.0,-9999.9,"0.0, 4000000000.0"
+DDM/Ddm_noise_m,True,"(1104,)",float64,none,The ratio of the square of the mean of the noise floor and the variance of the noise floor,1.0,0.0,-9999.9,"0.0, 2000.0"
+DDM/Ddm_peak_raw,True,"(1104,)",float64,none,Peak value in DDM raw counts,1.0,0.0,-9999.9,"0.0, 4000000000.0"
+DDM/Ddm_peak_snr,True,"(1104,)",float64,dB,"10lg(S_max/N_avg-1), where Smax is the maximum value (in raw counts) in a single DDM bin and Navg is the the average per-bin raw noise counts, at ddm_timestamp_utc.",1.0,0.0,-9999.9,"-200.0, 50.0"
+DDM/Ddm_sp_snr,True,"(1104,)",float64,dB,"10lg(S_sp/N_avg-1), where S_sp is the value of specular point (in raw counts) in a single DDM bin and Navg is the the average per-bin raw noise counts, at ddm_timestamp_utc.",1.0,0.0,-9999.9,"-200.0, 50.0"
+DDM/Ddm_sp_nbrcs,True,"(1104,)",float64,dB,Normalized BRCS of a 3 delay x 5 Doppler bin box centered at the specular point bin.,1.0,0.0,-9999.9,"-200.0, 200.0"
+DDM/Ddm_brcs_factor,True,"(1104,)",float64,dBW/dBm2,Factor used to compute DDM BRCS (dBm2) from DDM power (dBW),1.0,0.0,-9999.9,"-350.0, -200.0"
+DDM/Ddm_power_factor,True,"(1104,)",float64,dBW-1,Factor used to compute DDM power (dBW) from DDM counts (counts/power),1.0,0.0,-9999.9,"150.0, 300.0"
+DDM/Ddm_effective_area,True,"(9, 20, 1104)",float64,dBm^2,The effective scattering area of the 9x20 region of the DDM used to calculate DDM_NBRCS.,1.0,0.0,-9999.9,"0.0, 100.0"
+DDM/Ddm_quality_flag,True,"(1104,)",int32,none,"The L1 DDM quality flag of processing:
+       Bit 0: Set to 1 if overall quality is poor.
+       Bit 1: Set to 1 if any absolute value of the spacecraft roll/pitch/yaw is greater than the threshold1 degree.
+       Bit 2: Set to 1 if the absolute value of LNA temperature's change rate is greater than the threshold1 degree C per minute.
+       Bit 3: Set to 1 if the difference between this DDM noise floor and the previous DDM noise floor is greater than 10 percenthe thresholdt.
+       Bit 4: Set to 1 if the AGC status between this DDM and the previous DDM is different.
+       Bit 5: Set to 1 if the difference of the DDM noise floor calculated by two different methods is greater than the threshold10 percent.
+       Bit 6: Set to 1 if the specular point is over land.
+       Bit 7: Set to 1 if the specular point is within 25 km of land.
+       Bit 8: Set to 1 if direct_signal_exists in the DDM: The absolute value of the difference between the direct signal code phase and the DDM signal code phase is less than 12.5 chips.
+       Bit 9: Set to 1 if RFI is detected.
+       Bit 10: Set to 1 if the estimated specular point delay has a high uncertainty.
+       Bit 11: Set to 1 if the estimated specular point Doppler has a high uncertainty.
+       Bit 12: Set to 1 if the spacecraft's altitude is out of nominal altitude range.
+       Bit 13: Set to 1 if DDM power calibration conditions' temperature is out of normal range.
+       Bit 14: Set to 1 if DDM power calibration conditions' AGC value is out of normal range.
+       Bit 15: Set to 1 if the EIRP information of the GNSS satellite is unknown.
+       Bit 16: Set to 1 if negative value exists in the BRCS matrix used to calculate NBRCS.
+       Bit 17: Set to 1 if the specular point is over sea ice.
+       Bit 18: Set to 1 if the effective area is invalid.",1.0,0.0,-2147483648,"0, 2147483647"
+Specular/Sp_inc_angle,True,"(1104,)",float64,degree,"The specular point incidence angle, in degrees corresponding to ddm_time_utc. This is the angle between the line normal to the Earth's surface at the specular point and the line extending from the specular point to the spacecraft.",1.0,0.0,-9999.9,"0.0, 90.0"
+Time/Ddm_time_utc,True,"(1104,)",float64,s,The generation time of the DDM onboard.,1.0,0.0,-9999.9,"0.0, 1900000000.0"

@@ -1,0 +1,9 @@
+﻿variable,source_column,finite_count,finite_percent
+bins,ddm_valid_bins_stage04b,23754,100.0
+peak,ddm_peak_raw_stage04b,23754,100.0
+contrast,ddm_peak_to_background_db,23754,100.0
+snr,peak_snr_db,23613,99.40641576155595
+nbrcs,nbrcs_product,22969,96.69529342426539
+flag,quality_flag,23754,100.0
+lat,sp_lat,23754,100.0
+lon,sp_lon,23754,100.0

@@ -1,0 +1,130 @@
+﻿variable,shape,dtype,units,description
+Channel/Direct_antenna_id,"(1104,)",int32,none,"The flag of the direct signal antennal. 0:foward annenna,5:backward antenna"
+Channel/Direct_signal_noise,"(1104,)",float64,none,The noise floor of direct signal channel with coherent time 1ms.
+Channel/Direct_signal_snr,"(1104,)",float64,dB,10lg(zenith signal power/zenith signal noise) at ddm_time_utc.
+Channel/Rx_channel_status,"(1104,)",int32,none,The current work status of the reflection channel.0:empty;1:setting;2:tracking the reflection signal
+DDM/Ddm_brcs_factor,"(1104,)",float64,dBW/dBm2,Factor used to compute DDM BRCS (dBm2) from DDM power (dBW)
+DDM/Ddm_doppler_refer,"(1104,)",float64,Hz,The central doppler (at column 10) of the DDM.
+DDM/Ddm_effective_area,"(9, 20, 1104)",float64,dBm^2,The effective scattering area of the 9x20 region of the DDM used to calculate DDM_NBRCS.
+DDM/Ddm_noise_m,"(1104,)",float64,none,The ratio of the square of the mean of the noise floor and the variance of the noise floor
+DDM/Ddm_noise_raw,"(1104,)",float64,none,The mean noise floor of the raw DDM
+DDM/Ddm_noise_source,"(1104,)",int32,none,"DDM noise floor source to calculate the mean noise.
+       Source 1: the average of noise_odd and noise_even calculated by the receiver.
+       Source 2: average of counts at delays before -2 chips. 
+       Bit 0: the average of source 1 and source 2.
+       Bit 1: source 2 because the relative difference between source 1 and source 2 is too large.
+       Bit 2: source 1 because the number of counts in source 2 is too small.
+       Bit 3: source 1 because the number of rows in source 2 is less than 1."
+DDM/Ddm_peak_column,"(1104,)",float64,none,The zero-based Doppler column of the peak value in the DDM
+DDM/Ddm_peak_delay,"(1104,)",float64,chips,"Delay of the DDM peak bin, in corresponding GNSS system chip"
+DDM/Ddm_peak_doppler,"(1104,)",float64,Hz,Doppler of the DDM peak bin
+DDM/Ddm_peak_raw,"(1104,)",float64,none,Peak value in DDM raw counts
+DDM/Ddm_peak_row,"(1104,)",float64,none,The zero-based delay row of the peak value in the DDM
+DDM/Ddm_peak_snr,"(1104,)",float64,dB,"10lg(S_max/N_avg-1), where Smax is the maximum value (in raw counts) in a single DDM bin and Navg is the the average per-bin raw noise counts, at ddm_timestamp_utc."
+DDM/Ddm_power_factor,"(1104,)",float64,dBW-1,Factor used to compute DDM power (dBW) from DDM counts (counts/power)
+DDM/Ddm_quality_flag,"(1104,)",int32,none,"The L1 DDM quality flag of processing:
+       Bit 0: Set to 1 if overall quality is poor.
+       Bit 1: Set to 1 if any absolute value of the spacecraft roll/pitch/yaw is greater than the threshold1 degree.
+       Bit 2: Set to 1 if the absolute value of LNA temperature's change rate is greater than the threshold1 degree C per minute.
+       Bit 3: Set to 1 if the difference between this DDM noise floor and the previous DDM noise floor is greater than 10 percenthe thresholdt.
+       Bit 4: Set to 1 if the AGC status between this DDM and the previous DDM is different.
+       Bit 5: Set to 1 if the difference of the DDM noise floor calculated by two different methods is greater than the threshold10 percent.
+       Bit 6: Set to 1 if the specular point is over land.
+       Bit 7: Set to 1 if the specular point is within 25 km of land.
+       Bit 8: Set to 1 if direct_signal_exists in the DDM: The absolute value of the difference between the direct signal code phase and the DDM signal code phase is less than 12.5 chips.
+       Bit 9: Set to 1 if RFI is detected.
+       Bit 10: Set to 1 if the estimated specular point delay has a high uncertainty.
+       Bit 11: Set to 1 if the estimated specular point Doppler has a high uncertainty.
+       Bit 12: Set to 1 if the spacecraft's altitude is out of nominal altitude range.
+       Bit 13: Set to 1 if DDM power calibration conditions' temperature is out of normal range.
+       Bit 14: Set to 1 if DDM power calibration conditions' AGC value is out of normal range.
+       Bit 15: Set to 1 if the EIRP information of the GNSS satellite is unknown.
+       Bit 16: Set to 1 if negative value exists in the BRCS matrix used to calculate NBRCS.
+       Bit 17: Set to 1 if the specular point is over sea ice.
+       Bit 18: Set to 1 if the effective area is invalid."
+DDM/Ddm_range_refer,"(1104,)",float64,m,The central doppler (at column 10) of the DDM.
+DDM/Ddm_raw_data,"(122, 20, 1104)",float64,none,122x20 array of DDM bin raw counts. These are the uncalibrated power values produced by the receiver.
+DDM/Ddm_sp_column,"(1104,)",float64,none,The zero-based Doppler column of the specular point doppler in the DDM based on the specular point calculated on the ground.
+DDM/Ddm_sp_delay,"(1104,)",float64,chips,Specular point delay in the DDM
+DDM/Ddm_sp_dles,"(1104,)",float64,dB,The slope of the second derivative of the DDM's leading edge slope
+DDM/Ddm_sp_doppler,"(1104,)",float64,Hz,Specular point Doppler in the DDM
+DDM/Ddm_sp_les,"(1104,)",float64,dB,Leading edge slope of a 3 delay x 5 Doppler bin box centered at the specular point bin.
+DDM/Ddm_sp_nbrcs,"(1104,)",float64,dB,Normalized BRCS of a 3 delay x 5 Doppler bin box centered at the specular point bin.
+DDM/Ddm_sp_normalized_snr,"(1104,)",float64,dBW-1,SNR at specular point normalized by bistatic radar equation.
+DDM/Ddm_sp_raw,"(1104,)",float64,none,Value of the specular point in the DDM raw counts
+DDM/Ddm_sp_row,"(1104,)",float64,none,The zero-based delay row of the specular point delay in the DDM based on the specular point calculated on the ground.
+DDM/Ddm_sp_snr,"(1104,)",float64,dB,"10lg(S_sp/N_avg-1), where S_sp is the value of specular point (in raw counts) in a single DDM bin and Navg is the the average per-bin raw noise counts, at ddm_timestamp_utc."
+DDM/Sp_delay_doppler_flag,"(1104,)",int32,none,"The method and quality flag to find specular position in DDM:
+       0: Interpolation and derivative method are used. The delay, doppler values corresponding to the specular point are not out of the normal range.
+       1: Interpolation and SSH modified method are used because the derivative method has a high uncertainty.
+       2: The specular point is over non-sea surface. After interpolation, the specular position is set to be the peak position.
+       3: Only SSH modified method is used because the SNR is low.
+       4: The specular point is over non-sea surface and the SNR is low. The specular position is set to be the peak position without interpolation."
+Receiver/Rx_alt,"(1104,)",float64,m,"Spacecraft altitude above WGS-84 ellipsoid, in meters, at ddm_time_utc"
+Receiver/Rx_attitude_status,"(1104,)",int32,none,The spacecraft tracker attitude status. 0 by default.
+Receiver/Rx_clk_bias,"(1104,)",float64,m,"The receiver clock bias (in seconds) multiplied by the speed of light as reported by the receiver, interpolated to ddm_time_utc, in meters."
+Receiver/Rx_clk_bias_rate,"(1104,)",float64,m/s,"The receiver clock bias rate (in seconds/second) multiplied by the speed of light as reported by the DDMI, interpolated to ddm_time_utc, in m/s."
+Receiver/Rx_fly_direction,"(1104,)",int32,none,Spacecraft fly direction.0: With the head forward;4369: With the head backward;8738:Unknow fly direction
+Receiver/Rx_lat,"(1104,)",float64,degree,"Subsatellite point latitude, in degrees North, at ddm_time_utc"
+Receiver/Rx_lon,"(1104,)",float64,degree,"Subsatellite point longitude, in degrees East, at ddm_time_utc"
+Receiver/Rx_pitch,"(1104,)",float64,degree,"Spacecraft pitch angle relative to the orbit frame, in radians at ddm_time_utc"
+Receiver/Rx_pos_x,"(1104,)",float64,m,"The X component of the spacecraft WGS84 reference frame ECEF position, in meters, at ddm_time_utc."
+Receiver/Rx_pos_y,"(1104,)",float64,m,"The Y component of the spacecraft WGS84 reference frame ECEF position, in meters, at ddm_time_utc."
+Receiver/Rx_pos_z,"(1104,)",float64,m,"The Z component of the spacecraft WGS84 reference frame ECEF position, in meters, at ddm_time_utc."
+Receiver/Rx_roll,"(1104,)",float64,degree,"Spacecraft roll angle relative to the orbit frame, in radians at ddm_time_utc"
+Receiver/Rx_vel_x,"(1104,)",float64,m/s,"The X component of the spacecraft WGS84 reference frame ECEF velocity, in m/s, at ddm_time_utc"
+Receiver/Rx_vel_y,"(1104,)",float64,m/s,"The Y component of the spacecraft WGS84 reference frame ECEF velocity, in m/s, at ddm_time_utc"
+Receiver/Rx_vel_z,"(1104,)",float64,m/s,"The Z component of the spacecraft WGS84 reference frame ECEF velocity, in m/s, at ddm_time_utc"
+Receiver/Rx_yaw,"(1104,)",float64,degree,"Spacecraft yaw angle relative to the orbit frame, in radians  at ddm_time_utc"
+Specular/Rx_sp_range,"(1104,)",float64,m,Range from receiver to specular point
+Specular/Sp_alt,"(1104,)",float64,m,"Altitude of the specular point relative to the WGS 84 datum in meters corresponding to ddm_time_utc, as calculated on the ground. Note that an approximated DTU10 mean sea surface height model is used to calculate the specular point altitude."
+Specular/Sp_antenna_gain,"(1104,)",float64,dB,"The receive antenna gain in the direction of the specular point, in dBi, at ddm_time_utc."
+Specular/Sp_az_antenna,"(1104,)",float64,degree,"Let line A be the line that extends from the spacecraft to the specular point. Let line B be the projection of line A onto the spacecraft antenna frame XY plane. sp_az_body is the angle between the spacecraft antenna frame +X axis and line B, in degrees. "
+Specular/Sp_az_body,"(1104,)",float64,degree,"Let line A be the line that extends from the spacecraft to the specular point. Let line B be the projection of line A onto the spacecraft body frame XY plane. sp_az_body is the angle between the spacecraft body frame +X axis and line B, in degrees."
+Specular/Sp_az_orbit,"(1104,)",float64,degree,"Let line A be the line that extends from the spacecraft to the specular point. Let line B be the projection of line A onto the orbit frame XY plane. sp_az_orbit is the angle between the orbit frame +X axis (the velocity vector) and line B, in degrees."
+Specular/Sp_az_pattern,"(1104,)",float64,degree,"Let line A be the line that extends from the spacecraft to the specular point, at ddm_time_utc. Let line B be the projection of line A onto the spacecraft antenna pattern frame XY plane. sp_az_body is the angle between the spacecraft antenna frame +X axis and line B, in degrees, at ddm_time_utc."
+Specular/Sp_fresnel_coeff_square,"(1104,)",float64,none,The square of the left hand circularly polarized Fresnel electromagnetic voltage reflection coefficient for a smooth ocean surface at the specular point location and incidence angle.
+Specular/Sp_inc_angle,"(1104,)",float64,degree,"The specular point incidence angle, in degrees corresponding to ddm_time_utc. This is the angle between the line normal to the Earth's surface at the specular point and the line extending from the specular point to the spacecraft."
+Specular/Sp_lat,"(1104,)",float64,degree,"Specular point latitude, in degrees North corresponding to ddm_time_utc."
+Specular/Sp_lon,"(1104,)",float64,degree,"Specular point longitude, in degrees North corresponding to ddm_time_utc."
+Specular/Sp_pos_x,"(1104,)",float64,m,"The X component of the specular point position in the ECEF coordinate system, in meters corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Sp_pos_y,"(1104,)",float64,m,"The Y component of the specular point position in the ECEF coordinate system, in meters corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Sp_pos_z,"(1104,)",float64,m,"The Z component of the specular point position in the ECEF coordinate system, in meters corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Sp_surface_type,"(1104,)",float64,none,Land-sea mask: 0 = Sea or inland water; 1 = land; 0-1 means between land and sea or inland water.
+Specular/Sp_tcg,"(1104,)",float64,none,Sp_tcg is equal to the effective scattering area times brcs_factor and power_factor and divided by the noise floor at the specular point.
+Specular/Sp_theta_antenna,"(1104,)",float64,degree,"The angle between the spacecraft antenna frame +Z axis and the line extending from the spacecraft to the specular point, in degrees."
+Specular/Sp_theta_body,"(1104,)",float64,degree,"The angle between the spacecraft body frame +Z axis and the line extending from the spacecraft to the specular point, in degrees."
+Specular/Sp_theta_orbit,"(1104,)",float64,degree,"The angle between the orbit frame +Z axis and the line extending from the spacecraft to the specular point, in degrees."
+Specular/Sp_theta_pattern,"(1104,)",float64,degree,"The angle between the spacecraft antenna pattern frame +Z axis and the line extending from the spacecraft to the specular point, in degrees."
+Specular/Sp_vel_x,"(1104,)",float64,m/s,"The X component of the specular point velocity in the ECEF coordinate system, in m/s corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Sp_vel_y,"(1104,)",float64,m/s,"The Y component of the specular point velocity in the ECEF coordinate system, in m/s corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Sp_vel_z,"(1104,)",float64,m/s,"The Z component of the specular point velocity in the ECEF coordinate system, in m/s corresponding to ddm_time_utc, as calculated on the ground."
+Specular/Tx_sp_range,"(1104,)",float64,m,Range from transmitter to specular point.
+Time/Ddm_gps_second,"(1104,)",float64,s,The GPS second of GPS time
+Time/Ddm_gps_week,"(1104,)",int32,weak,The GPS week of GPS time
+Time/Ddm_time_utc,"(1104,)",float64,s,The generation time of the DDM onboard.
+Time/Ddm_track_id,"(1104,)",int32,none,A track is a temporally contiguous series of DDMs that have the same prn_code. Each track in the file is assigned a unique track_id starting with zero. track_id ranges from 0 to N.
+Time/Sample_num,"(1104,)",int32,none,DDM sample sequence number
+Transmitter/Gnss_block_flag,"(1104,)",int32,none,"GNSS_block_flag is used to indicate the block or type for a certain GNSS satellite.
+       For GPS satellite:
+       22 = II-R
+       23 = IIR-M
+       24 = II-F
+       31 = III-A.
+       For BDS satellite:
+       the First number indicates the type of system:
+       1 = BD-3S
+       2 = BD-2
+       3 = BD-3
+       The second number indicate the type of orbit:
+       1 = GEO
+       2 = IGSO
+       3 = MEO."
+Transmitter/Gnss_prn_code,"(1104,)",int32,none,The PRN code of the GNSS signal associated with the DDM.
+Transmitter/Gnss_svn_num,"(1104,)",int32,none,The GNSS unique space vehicle number that transmitted prn_code.
+Transmitter/Tx_pos_x,"(1104,)",float64,m,"The X component of the GNSS spacecraft WGS84 reference frame ECEF position, in meters, at sending time."
+Transmitter/Tx_pos_y,"(1104,)",float64,m,"The Y component of the GNSS spacecraft WGS84 reference frame ECEF position, in meters, at sending time."
+Transmitter/Tx_pos_z,"(1104,)",float64,m,"The Z component of the GNSS spacecraft WGS84 reference frame ECEF position, in meters, at sending time."
+Transmitter/Tx_vel_x,"(1104,)",float64,m/s,"The X component of the GNSS spacecraft WGS84 reference frame ECEF velocity in meters, at sending time."
+Transmitter/Tx_vel_y,"(1104,)",float64,m/s,"The Y component of the GNSS spacecraft WGS84 reference frame ECEF velocity in meters, at sending time."
+Transmitter/Tx_vel_z,"(1104,)",float64,m/s,"The Z component of the GNSS spacecraft WGS84 reference frame ECEF velocity in meters, at sending time."
