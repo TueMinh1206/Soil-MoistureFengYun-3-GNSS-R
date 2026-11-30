@@ -1,0 +1,5 @@
+config,field,matched_sp,equal_sp,mismatch_sp
+5km_12h,smap_file,305,305,0
+5km_12h,smap_branch,305,305,0
+5km_12h,smap_pixel,305,305,0
+5km_12h,smap_time_utc,305,305,0

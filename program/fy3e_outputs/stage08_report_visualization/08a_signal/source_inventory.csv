@@ -1,0 +1,4 @@
+source,path,present
+sp,fy3e_outputs\stage04g2\final\fy3e_stage04g2_all_sp_features.csv,True
+ddm,fy3e_outputs\stage04g2\final\feature_summary.csv,True
+reflectivity,fy3e_outputs\stage06b\forward_metrics_db.csv,True

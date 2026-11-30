@@ -1,0 +1,14 @@
+{
+  "assignments_sha256": "b4fa16029cad559849ff9d363c5c63e635f3a0e53048f70ed2d1f4e8d0100b8c",
+  "inventory_sha256": "a2330bfab7442569abad6b53385a8120cb6151c966bdba2bf64d787993142189",
+  "feasible_cases": 34,
+  "methods": [
+    "sp_M1",
+    "sp_M2",
+    "sp_M3",
+    "nearest_M1",
+    "nearest_M2",
+    "nearest_M3"
+  ],
+  "epoch_status": "provisional"
+}

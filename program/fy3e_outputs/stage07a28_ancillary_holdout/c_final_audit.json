@@ -1,0 +1,18 @@
+{
+  "locked_folds": 34,
+  "methods": 6,
+  "c1_models": 5,
+  "c2_scenarios": 10,
+  "total_cases": 3060,
+  "prediction_records": 124560,
+  "valid_predictions": 74864,
+  "c1_fitted_cases": 1020,
+  "available_valid_cases": 1996,
+  "pairwise_valid_cases": 8646,
+  "common6_valid_cases": 1158,
+  "common_c1_valid_cases": 1020,
+  "ancillary_independent": false,
+  "rms_measured": false,
+  "epoch_status": "provisional",
+  "final_model_selected": false
+}

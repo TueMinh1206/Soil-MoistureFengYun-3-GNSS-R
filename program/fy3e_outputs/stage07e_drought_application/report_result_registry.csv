@@ -1,0 +1,31 @@
+stage,content,path,present
+06B,All original retrieval metrics,fy3e_outputs\stage06b5_comparison\available.csv,True
+06B,Original paired retrieval metrics,fy3e_outputs\stage06b5_comparison\pairwise.csv,True
+B,Full split feasibility incl Strict/Joint,fy3e_outputs\stage07a24b_block_holdout\split_inventory.csv,True
+A,SMAP unused common support,fy3e_outputs\stage07a23_final_audit\common_support_summary.csv,True
+A,Time sensitivity,fy3e_outputs\stage07a23_final_audit\matched_sensitivity_summary.csv,True
+A,Full-domain support,fy3e_outputs\stage07a23_final_audit\full_domain_summary.csv,True
+A,Feasibility,fy3e_outputs\stage07a23_final_audit\full_domain_feasibility_summary.csv,True
+B,All holdout models,fy3e_outputs\stage07a29_holdout_synthesis\model_inventory.csv,True
+B,Available,fy3e_outputs\stage07a29_holdout_synthesis\scientific_summary.csv,True
+B,Common6,fy3e_outputs\stage07a29_holdout_synthesis\common6_summary.csv,True
+B,Family common,fy3e_outputs\stage07a29_holdout_synthesis\family_common_summary.csv,True
+B,Pairwise,fy3e_outputs\stage07a29_holdout_synthesis\pairwise_summary.csv,True
+B,Map comparison,fy3e_outputs\stage07a30_holdout_mapping\fixed_b4\map_paired_summary.csv,True
+C,Exact point results,fy3e_outputs\stage07a31_era5_land\monthly\point_month_summary.csv,True
+C,B4 ERA5,fy3e_outputs\stage07a31_era5_land\monthly\b4_era5_summary.csv,True
+C,Archive ERA5,fy3e_outputs\stage07a31_era5_land\monthly\archive_map_summary.csv,True
+C,Paired Skill,fy3e_outputs\stage07c_climatology\era5_monthly\C_point_paired_skill.csv,True
+07C,Reference climatology,fy3e_outputs\stage07c_climatology\era5_monthly\era5_reference_climatology.csv,True
+07C,Reference anomaly,fy3e_outputs\stage07c_climatology\era5_monthly\era5_reference_anomalies.csv,True
+07C,Fixed support,fy3e_outputs\stage07c_climatology\era5_monthly\fy_fixed_support_inventory.csv,True
+07D,All archive series,fy3e_outputs\stage07d_anomaly\archive_series_inventory.csv,True
+07D,All OOF cases,fy3e_outputs\stage07d_anomaly\oof_case_inventory.csv,True
+07D,Monthly changes,fy3e_outputs\stage07d_anomaly\archive_monthly_change_series.csv,True
+07D,OOF change summary,fy3e_outputs\stage07d_anomaly\oof_change_summary.csv,True
+07D,Archive metrics,fy3e_outputs\stage07d_anomaly\archive_change_metrics.csv,True
+07D,Relative departures,fy3e_outputs\stage07d_anomaly\relative_departure_change_summary.csv,True
+07D,Study-centered comparison,fy3e_outputs\stage07d_anomaly\study_centered_metrics.csv,True
+07E,ERA thresholds,fy3e_outputs\stage07e_drought_application\era_threshold_sensitivity.csv,True
+07E,Joint evidence,fy3e_outputs\stage07e_drought_application\fy_joint_evidence_summary.csv,True
+07E,Raster manifest,fy3e_outputs\stage07e_drought_application\raster_manifest.csv,True

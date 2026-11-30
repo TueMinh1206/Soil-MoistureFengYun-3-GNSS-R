@@ -1,0 +1,9 @@
+experiment,method,k,seed,n,bic,aic,converged,min_cluster,features
+base,M1,4,42,14422,61238.40561709351,60912.61568290201,True,1705,signed_c3x5;signed_phpr;les;tes;npsr
+base,M2,4,73,14422,121047.67278482366,120721.88285063216,True,1602,signed_c3x5;signed_phpr;les;tes;npsr
+base,M3,4,73,14422,90295.28220009772,89969.49226590621,True,868,signed_c3x5;signed_phpr;les;tes;npsr
+entropy,M1,4,101,16989,100818.10238116121,100423.34599206733,True,1938,signed_c3x5;signed_phpr;les;tes;npsr;entropy
+entropy,M3,4,73,16989,138884.20579665148,138489.4494075576,True,652,signed_c3x5;signed_phpr;les;tes;npsr;entropy
+width,M1,4,73,648,7973.778423324395,7709.818872239611,True,45,signed_c3x5;signed_phpr;les;tes;npsr;fwhm_delay_bins;fwhm_doppler_bins
+width,M2,4,73,648,7590.05308547987,7326.093534395086,True,73,signed_c3x5;signed_phpr;les;tes;npsr;fwhm_delay_bins;fwhm_doppler_bins
+width,M3,4,101,648,8763.981998400683,8500.022447315898,True,43,signed_c3x5;signed_phpr;les;tes;npsr;fwhm_delay_bins;fwhm_doppler_bins

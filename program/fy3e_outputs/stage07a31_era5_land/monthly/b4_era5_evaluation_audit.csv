@@ -1,0 +1,13 @@
+support,comparison,cases,valid_cases,available_cells
+available,sm_direct__vs__era_target,359424,31160,584330
+available,sm_direct__vs__sm_ref,359424,31160,584330
+available,idw__vs__era_target,359424,6196,62953
+available,idw__vs__sm_ref,359424,6196,62953
+available,kriging__vs__era_target,359424,3884,44475
+available,kriging__vs__sm_ref,359424,3884,44475
+common,sm_direct__vs__era_target,359424,3884,44475
+common,sm_direct__vs__sm_ref,359424,3884,44475
+common,idw__vs__era_target,359424,3884,44475
+common,idw__vs__sm_ref,359424,3884,44475
+common,kriging__vs__era_target,359424,3884,44475
+common,kriging__vs__sm_ref,359424,3884,44475

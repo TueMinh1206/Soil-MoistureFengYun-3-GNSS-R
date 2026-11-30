@@ -1,0 +1,10 @@
+config,design,train_before,train,test,train_pixel_days,test_pixel_days,train_files,test_files,eligible,feasible
+3km_6h,temporal,63,63,5,63,5,9,3,68,False
+5km_12h,temporal,276,276,18,245,18,30,4,294,True
+10km_24h,temporal,938,938,118,622,73,67,9,1056,True
+3km_6h,spatial,0,0,30,0,30,0,6,68,False
+5km_12h,spatial,0,0,110,0,96,0,21,294,False
+10km_24h,spatial,8,8,398,4,244,3,55,1056,False
+3km_6h,joint,0,0,3,0,3,0,1,68,False
+5km_12h,joint,0,0,12,0,12,0,2,294,False
+10km_24h,joint,8,8,45,4,26,3,6,1056,False

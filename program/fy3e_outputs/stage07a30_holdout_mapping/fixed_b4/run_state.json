@@ -1,0 +1,27 @@
+{
+  "input_hashes": {
+    "cells": "05b6d1bd86a05bd2f6f7fe6662faa5b9b59d3c600ff7acf3204c252d78f12f49",
+    "inventory": "f789a375b1bd50e447bd1ebadef0eef6afbf264cba7195e6a9ceb0156929cf17",
+    "models": "601d76bfdd4ec2d2e89ec51f6cd05e23350884b56b11fc31f3e43686b9ba11c2"
+  },
+  "holdout_lock": {
+    "assignments_sha256": "b4fa16029cad559849ff9d363c5c63e635f3a0e53048f70ed2d1f4e8d0100b8c",
+    "inventory_sha256": "a2330bfab7442569abad6b53385a8120cb6151c966bdba2bf64d787993142189",
+    "feasible_cases": 34,
+    "methods": [
+      "sp_M1",
+      "sp_M2",
+      "sp_M3",
+      "nearest_M1",
+      "nearest_M2",
+      "nearest_M3"
+    ],
+    "epoch_status": "provisional"
+  },
+  "cases": 359424,
+  "cell_records": 584330,
+  "status": "EVALUATED",
+  "plan_seconds": 20.153397399932146,
+  "interpolation_seconds": 478.2362019000575,
+  "evaluation_seconds": 49.07480389997363
+}

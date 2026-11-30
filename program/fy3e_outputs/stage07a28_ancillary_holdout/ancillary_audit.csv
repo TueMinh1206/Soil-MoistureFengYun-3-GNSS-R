@@ -1,0 +1,4 @@
+config,total_sp,matched_sp,identity_ok,vod_ok,rough_ok,ancillary_ok
+3km_6h,17971,75,75,75,75,75
+5km_12h,17971,305,305,305,305,305
+10km_24h,17971,1108,1108,1108,1108,1108

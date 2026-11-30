@@ -1,0 +1,18 @@
+{
+  "locked_folds": 34,
+  "models": 24,
+  "methods": 6,
+  "prediction_records": 199296,
+  "model_cases": 4896,
+  "available_valid_cases": 2893,
+  "common6_valid_cases": 1968,
+  "pairwise_cases": 56304,
+  "pairwise_valid_cases": 19100,
+  "all_common_valid_cases": 0,
+  "epoch_status": "provisional",
+  "ancillary_independent": false,
+  "rms_measured": false,
+  "confidence_intervals_computed": false,
+  "final_model_selected": false,
+  "map_validation_completed": false
+}

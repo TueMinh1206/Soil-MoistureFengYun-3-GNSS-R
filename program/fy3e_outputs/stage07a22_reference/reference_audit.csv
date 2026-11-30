@@ -1,0 +1,4 @@
+scenario,input_records,unique_keys,conflict_keys,conflict_records,reference_records,days,files
+AM_only,58606,57227,1362,2724,55865,221,540
+APM_only,49249,47870,1363,2726,46507,206,475
+Merged_consistent,107855,73007,23355,49458,49652,234,543

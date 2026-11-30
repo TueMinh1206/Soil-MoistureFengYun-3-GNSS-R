@@ -1,0 +1,14 @@
+{
+  "locked_folds": 34,
+  "brcs_methods": 6,
+  "b2_prediction_records": 8304,
+  "b2_valid_records": 8057,
+  "available_cases": 1020,
+  "pairwise_B1_B2_cases": 204,
+  "pairwise_B1_B2_valid_cases": 204,
+  "common6_cases": 1020,
+  "common12_cases": 408,
+  "common12_valid_cases": 396,
+  "epoch_status": "provisional",
+  "final_model_selected": false
+}

@@ -1,0 +1,4 @@
+config,forward_sp,ddm_sp,merged_sp,quality_match,n_features,sp_with_ddm,sp_without_ddm,status
+3km_6h,17971,17971,17971,17971,52,17731,240,PASS
+5km_12h,17971,17971,17971,17971,52,17731,240,PASS
+10km_24h,17971,17971,17971,17971,52,17731,240,PASS

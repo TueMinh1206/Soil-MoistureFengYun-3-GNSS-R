@@ -1,0 +1,18 @@
+{
+  "locked_folds": 34,
+  "methods": 6,
+  "grid_sizes": [
+    9,
+    18,
+    36,
+    50
+  ],
+  "fit_cases": 816,
+  "fitted_cases": 762,
+  "prediction_records": 33216,
+  "valid_predictions": 2436,
+  "available_valid_cases": 30,
+  "common6_valid_cases": 30,
+  "epoch_status": "provisional",
+  "final_model_selected": false
+}

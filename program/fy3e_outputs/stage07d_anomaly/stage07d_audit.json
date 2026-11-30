@@ -1,0 +1,16 @@
+{
+  "status": "EXPERIMENT_COMPLETE",
+  "archive_series": 198,
+  "oof_cases_scenarios": 9792,
+  "archive_lag_pairs": 12590,
+  "oof_lag_pairs": 8234,
+  "oof_metric_cases": 117504,
+  "oof_metric_ok": 318,
+  "archive_metric_cases": 504,
+  "archive_metric_ok": 114,
+  "study_centered_ok": 78,
+  "minimum_pairs": 10,
+  "minimum_transition_months": 2,
+  "model_selection": false,
+  "fy_climatological_z_computed": false
+}

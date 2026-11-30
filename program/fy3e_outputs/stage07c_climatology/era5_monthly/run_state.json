@@ -1,0 +1,20 @@
+{
+  "status": "REFERENCE_READY",
+  "baseline_start": 1991,
+  "baseline_end": 2020,
+  "required_baseline_months": 360,
+  "missing_baseline_months": 0,
+  "missing_fy_calendar_months": 0,
+  "utm_cells": 510,
+  "climatology_cell_calendar_months": 6120,
+  "eligible_climatology": 6120,
+  "valid_reference_anomalies": 10710,
+  "fy_matched_reference_anomalies": 22291,
+  "fixed_full_support_series": 0,
+  "fixed_active_support_series": 78,
+  "minimum_fixed_area": 0.8,
+  "minimum_years": 30,
+  "reference_only": true,
+  "fy_standardized_anomaly_computed": false,
+  "drought_classification": false
+}

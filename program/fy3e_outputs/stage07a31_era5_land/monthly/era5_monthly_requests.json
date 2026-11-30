@@ -1,0 +1,296 @@
+[
+  {
+    "file": "era5land_monthly_202208.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2022",
+      "month": "08",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202209.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2022",
+      "month": "09",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202210.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2022",
+      "month": "10",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202211.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2022",
+      "month": "11",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202212.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2022",
+      "month": "12",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202301.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "01",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202302.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "02",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202303.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "03",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202304.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "04",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202305.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "05",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202306.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "06",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202307.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "07",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202308.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "08",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  },
+  {
+    "file": "era5land_monthly_202309.nc",
+    "dataset": "reanalysis-era5-land-monthly-means",
+    "request": {
+      "product_type": "monthly_averaged_reanalysis",
+      "variable": [
+        "volumetric_soil_water_layer_1"
+      ],
+      "year": "2023",
+      "month": "09",
+      "time": "00:00",
+      "area": [
+        14.7,
+        106.6,
+        11.0,
+        110.1
+      ],
+      "data_format": "netcdf",
+      "download_format": "unarchived"
+    }
+  }
+]

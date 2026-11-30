@@ -30,6 +30,11 @@ qc_output/
 /output/
 program/output/
 
+# Oversized generated outputs rejected by GitHub (>100 MiB)
+program/fy3e_outputs/stage07a30_holdout_mapping/fixed_b4/oof_interpolation_predictions.csv
+program/fy3e_outputs/stage07a23_final_audit/reference_time_scenarios.csv
+program/fy3e_outputs/stage04g1/waveform_cache.npz
+
 # Raw satellite data
 data_raw/
 

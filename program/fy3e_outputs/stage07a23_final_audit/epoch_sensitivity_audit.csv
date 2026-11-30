@@ -1,0 +1,10 @@
+time_case,offset_hours,scenario,records_before,changed_day,overlap_used,records_after
+minus12h,-12,AM_only,55865,0,13,55852
+minus12h,-12,APM_only,46507,15768,13,46494
+minus12h,-12,Merged_consistent,49652,15768,2,49650
+original,0,AM_only,55865,0,0,55865
+original,0,APM_only,46507,0,0,46507
+original,0,Merged_consistent,49652,0,0,49652
+plus12h,12,AM_only,55865,55865,13,55852
+plus12h,12,APM_only,46507,30739,13,46494
+plus12h,12,Merged_consistent,49652,33884,2,49650

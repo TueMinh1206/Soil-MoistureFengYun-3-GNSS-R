@@ -1,0 +1,2 @@
+total_cases,feasible_cases,total_target_cells,active_target_cells,eligible_targets,total_blocks,blocks_with_eligible_targets,fit_candidates,variogram_fit_calls,fit_cache_hits,fit_ok_blocks,idw_success,kriging_success,fit_seconds,total_seconds,fit_runtime_fraction
+359424,11102,584330,142329,62953,398267,42927,33254,22802,10452,30584,62953,44475,463.6430039377883,478.2362019000575,0.9694853758366898
